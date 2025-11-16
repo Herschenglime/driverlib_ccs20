@@ -1,0 +1,167 @@
+[
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/adc.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/aes.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/can.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/comp.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/cpu.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/crc.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/des.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/eeprom.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/emac.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/epi.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/flash.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/fpu.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/gpio.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/hibernate.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/i2c.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/interrupt.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/lcd.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/mpu.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/onewire.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/pwm.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/qei.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/shamd5.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ssi.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/sw_crc.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/sysctl.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/sysexc.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/systick.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/timer.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/uart.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/udma.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/usb.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/watchdog.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug",
+      "command"   : "clang++ -x -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\"",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/epi_workaround_ccs.s"
+   }
+]
